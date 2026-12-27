@@ -2,7 +2,7 @@
 
 # PIT / WALL Race Engineer
 
-[Download 1.3](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.3/PitWall-1.3-Setup.exe) · [Project roadmap](ROADMAP.md) · [Release notes](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases)
+[Download 1.3](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.3/PitWall-1.3-Setup.exe) · [Privacy policy](PRIVACY.md) · [Consumer agreement](CONSUMER-AGREEMENT.md) · [Project roadmap](ROADMAP.md) · [Release notes](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases)
 
 **Free for Windows x64 • F1 25 on PC • Local voice recognition and playback**
 
@@ -64,6 +64,8 @@ The next planned update focuses on clearer follow-up questions, smoother spoken 
 | 1.0 · Dashboard and maps | Introduced local radio, lap coaching and detachable windows, followed by smoother car movement and improved Setup Lab controls. |
 
 **Local operation** — Radio recognition and playback run on your PC. You don’t need a paid voice service or an ElevenLabs account. Downloading builds and checking GitHub for updates require internet access.
+
+**Your data** — PIT / WALL stores driver profiles, session history and telemetry locally. You can remove saved data when uninstalling. The [privacy policy](PRIVACY.md) explains backups, update requests and the additional deletion controls in the upcoming v1.4 build. Review the [consumer agreement](CONSUMER-AGREEMENT.md) before use.
 
 **Backup and recovery** — Open **Settings → Setup & data** for backups, diagnostics or to rerun the wizard. To uninstall, use Windows Installed apps and select **PIT WALL Race Engineer**. Leave saved data removal unchecked if you want to keep your profile and recordings.
 
