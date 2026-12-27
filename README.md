@@ -2,23 +2,23 @@
 
 # <img src="PIT-WALL-Profile.png" width="44" height="44" align="absmiddle" alt=""> PIT / WALL Race Engineer
 
-[Download 1.7](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.7/PitWall-1.7-Setup.exe) · [Privacy policy](PRIVACY.md) · [Consumer agreement](CONSUMER-AGREEMENT.md) · [Project roadmap](ROADMAP.md) · [Release notes](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases)
+[Download 1.8](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.8/PitWall-1.8-Setup.exe) · [Privacy policy](PRIVACY.md) · [Consumer agreement](CONSUMER-AGREEMENT.md) · [Project roadmap](ROADMAP.md) · [Release notes](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases)
 
 **Free for Windows x64 • F1 25 on PC • Local voice recognition and playback**
 
 Ask Chris where you’ll rejoin after a pit stop, see which tyre is wearing fastest, or compare your corner exits with your best lap. PIT / WALL reads the game's UDP telemetry while you drive. You stay in control of your car and setup.
 
-**New in 1.7** · Ask Chris “Should we pit now?” and follow up with “What about two more laps?” or “One lap instead?” Check **Weekend log → Cut short** after the session to see what interrupted a call and what Chris said next.
+**New in 1.8** · Ask Chris “What about two more laps?” after discussing a pit stop. Follow up with “Traffic then?” to hear the projected rejoin for that lap. Try “One lap instead?” to compare a shorter stint.
 
 | Getting started | What to do |
 | --- | --- |
-| **First installation** | [Download PIT / WALL Race Engineer 1.7 for Windows x64](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.7/PitWall-1.7-Setup.exe) · 1.16 GB |
+| **First installation** | [Download PIT / WALL Race Engineer 1.8 for Windows x64](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.8/PitWall-1.8-Setup.exe) · 1.16 GB |
 | **Existing installation** | Save your edits and stop driving or recording. Back up in Settings → Setup & data, then open **Settings → Check for updates → Update and restart**. |
-| **Already on 1.7** | [View release history](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases) or try a demo below. |
+| **Already on 1.8** | [View release history](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases) or try a demo below. |
 
-**Updating from 1.6?** Compatible installations download a 2.1 MB patch. Upgrading from 1.3 requires the full 1.16 GB download and 4.1 GB of free space. Your local profile stays in place. No uninstall is needed.
+**Updating from 1.7?** Compatible installations download a 2.15 MB patch. Upgrading from 1.3 requires the full 1.16 GB download and 4.1 GB of free space. Your local profile stays in place. No uninstall is needed.
 
-Choose **PitWall-1.7-Setup.exe** for a first install. The Windows installer is unsigned. The smaller update executable and signed manifest serve the in-app updater. GitHub’s source archives contain this download page and images.
+Choose **PitWall-1.8-Setup.exe** for a first install. The Windows installer is unsigned. The smaller update executable and signed manifest serve the in-app updater. GitHub’s source archives contain this download page and images.
 
 ![Race overview showing position, lap time, fuel and the circuit in Demo](Page0.png)
 
@@ -43,9 +43,9 @@ Click any screenshot to enlarge it. Press **Ctrl + K** to find a tool. Use **Pop
 
 ### Talk to Chris (Race Engineer)
 
-- **Traffic** — “Who is ahead?” Follow up with “Am I catching him?” or ask “Who’s in P10?”
+- **Traffic** — “Who’s ahead of me?” Follow up with “Am I catching him?”, “What rubber is he running?” or “Can we undercut him?”
 - **Car condition** — “Any damage?” or “How are my tyres?” Ask for a headset briefing and navigate with “next”, “back”, “repeat” or “stop”.
-- **Strategy** — “Where would I rejoin?” Predictions depend on available timing, tyre and session data.
+- **Strategy** — “Compare our pit options.” Chris uses recent clean laps to project traffic. Ask “How likely is the car ahead to pit?” for an estimate based on observed tyre stints.
 - **VR and wheel controls** — Assign a wheel or button box control in Settings. Try a practice session before hiding your HUD. Some answers still need the display, and urgent spotter calls can interrupt coaching.
 
 ### Improve between runs
@@ -62,6 +62,7 @@ We’re working on clearer coaching and shorter radio replies before braking zon
 
 | Release | Changes for drivers |
 | --- | --- |
+| [1.8 · Driver conversations and predictive pit strategy](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.8) | Follow a rival through a conversation, compare pit exit traffic across laps and ask about an overcut. Spoken gaps are shorter. |
 | [1.7 · Radio recovery and pit decisions](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.7) | Chris can retry relevant warnings and coaching, compare one or two more laps against boxing now, and follow your strategy questions. |
 | [1.6 · Race strategy and navigation](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.6) | See why the pit plan changed, compare stopping now with waiting a lap, and switch between numbered pages with Ctrl+1–9. |
 | [1.5 · Pit stop startup audio](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.5) | The radio click, wheel guns and engine pull-away now play in sync with the 3.5-second logo animation. Preview or disable the cue in Settings. |
