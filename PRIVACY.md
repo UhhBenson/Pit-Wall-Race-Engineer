@@ -1,6 +1,6 @@
 # PIT / WALL Race Engineer privacy policy
 
-**Applies to the Windows companion, versions 1.3 and 1.4.** Check your installed version in Settings.
+**Applies to the Windows companion, versions 1.3 through 1.5.** Check your installed version in Settings.
 
 ## Where your information goes
 
@@ -22,14 +22,14 @@ Live timing listens on this PC at 127.0.0.1, UDP port 20777. Speech recognition 
 
 Downloads and update checks use GitHub over HTTPS. GitHub and its delivery providers may process or retain connection details such as IP address, time, requested file and app version. The updater uses these requests to check and retrieve releases. It does not attach your driver records. See [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-In **1.3**, opening Settings normally checks GitHub. Clear the update source in Settings to disable checks. Weekend logs are automatic in Live. In **1.4**, weekend logging and checking GitHub when opening Settings are separate opt-ins, both off by default. You can still request updates manually. Turning logging off leaves previous files in place.
+In **1.3**, opening Settings normally checks GitHub. Clear the update source in Settings to disable checks. Weekend logs are automatic in Live. In **1.4 and 1.5**, weekend logging and checking GitHub when opening Settings are separate opt-ins, both off by default. You can still request updates manually. Turning logging off leaves previous files in place.
 
 ## Review, export and delete
 
 You can choose to delete your local data at any time. Finish any recording and leave the active session first so files can close safely.
 
-- **1.3 and 1.4** — Open Settings → Setup & data → My data. The standard installation stores its profile under `%LOCALAPPDATA%\PitWallTester\PIT WALL Data`. For complete removal with the app, uninstall through Windows Installed apps and select the option to remove saved data. Keeping data preserves it for reinstall.
-- **1.4** — In Settings → Privacy & Data, open the folder, export all categories to a private ZIP or select a category and choose Delete. Confirming closes the app and deletes the selected files. Settings includes driver history. Select **All local app data** to include local backups, or delete backups separately. The app recreates required empty folders.
+- **1.3 through 1.5** — Open Settings → Setup & data → My data. The standard installation stores its profile under `%LOCALAPPDATA%\PitWallTester\PIT WALL Data`. For complete removal with the app, uninstall through Windows Installed apps and select the option to remove saved data. Keeping data preserves it for reinstall.
+- **1.4 and 1.5** — In Settings → Privacy & Data, open the folder, export all categories to a private ZIP or select a category and choose Delete. Confirming closes the app and deletes the selected files. Settings includes driver history. Select **All local app data** to include local backups, or delete backups separately. The app recreates required empty folders.
 - Saved files remain until removed, replaced or rotated. Deleting an original does not remove an independent backup. Exports, copies in synchronized folders, externally saved reports and files you share are under your control. The app cannot delete those copies for you. ZIP exports are not password-protected.
 
 ## Getting help
