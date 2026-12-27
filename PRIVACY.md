@@ -1,6 +1,6 @@
 # PIT / WALL Race Engineer privacy policy
 
-**Applies to the Windows companion, versions 1.3 and 1.4.** Version 1.4 controls described below are for the upcoming build. Check your installed version in Settings.
+**Applies to the Windows companion, versions 1.3 and 1.4.** Check your installed version in Settings.
 
 ## Where your information goes
 
