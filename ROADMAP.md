@@ -4,8 +4,9 @@
 
 PIT / WALL helps drivers get usable answers without taking their eyes off the track. Our priorities are local radio, useful coaching and a free Windows companion that leaves room for the simulator.
 
-## Available now · [1.4](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.4)
+## Available now · [1.5](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.5)
 
+- **Startup** — Hear a pit stop as the logo appears. Version 1.5 keeps the existing animation length and startup sound controls.
 - **On track** — Ask Chris about gaps, damage, tyres and pit exit position. Follow the field on the circuit map or use a second monitor for the Pit Wall.
 - **In practice** — Compare corners against a reference lap and review setup changes across sessions.
 - **On Windows** — Install with one setup file or update in place through Settings. Compatible builds reuse installed speech models and voice recordings.
@@ -28,7 +29,7 @@ We plan to check these changes with recorded race weekends and live driving. We�
 | Target | Focus | What drivers should be able to do |
 | --- | --- | --- |
 | **Planned** | Setup and coaching | Compare similar laps, see which corners improved and hear when the evidence is too mixed to recommend a change. |
-| **1.5** | Race strategy | Reassess the pit window when a rival stops, the weather changes or a safety car comes out. Hear why the recommendation changed. |
+| **Planned** | Race strategy | Reassess the pit window when a rival stops, the weather changes or a safety car comes out. Hear why the recommendation changed. |
 | **1.6** | Rig displays | Explore live timing, maps and car condition on a phone, tablet or dedicated display over the local network. |
 | **2.0** | More simulators | Explore Le Mans Ultimate first, with advice tailored to the data and car classes each simulator supports. |
 
