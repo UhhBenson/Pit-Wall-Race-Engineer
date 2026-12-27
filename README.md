@@ -2,7 +2,7 @@
 
 # PIT / WALL Race Engineer
 
-[Download 1.3](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.3/PitWall-1.3-Setup.exe) · [Privacy policy](PRIVACY.md) · [Consumer agreement](CONSUMER-AGREEMENT.md) · [Project roadmap](ROADMAP.md) · [Release notes](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases)
+[Download 1.4](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.4/PitWall-1.4-Setup.exe) · [Privacy policy](PRIVACY.md) · [Consumer agreement](CONSUMER-AGREEMENT.md) · [Project roadmap](ROADMAP.md) · [Release notes](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases)
 
 **Free for Windows x64 • F1 25 on PC • Local voice recognition and playback**
 
@@ -10,11 +10,13 @@ Ask Chris where you’ll rejoin after a pit stop, see which tyre is wearing fast
 
 | Getting started | What to do |
 | --- | --- |
-| **First installation** | [Download PIT / WALL Race Engineer 1.3 for Windows x64](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.3/PitWall-1.3-Setup.exe) · 1.08 GB |
-| **Existing installation** | Save your edits and stop driving or recording. Open **Settings → Check for updates → Update and restart**. |
-| **Already on 1.3** | [View release history](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases) or try a demo below. |
+| **First installation** | [Download PIT / WALL Race Engineer 1.4 for Windows x64](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.4/PitWall-1.4-Setup.exe) · 1.16 GB |
+| **Existing installation** | Save your edits and stop driving or recording. Back up in Settings → Setup & data, then open **Settings → Check for updates → Update and restart**. |
+| **Already on 1.4** | [View release history](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases) or try a demo below. |
 
-Choose **PitWall-1.3-Setup.exe** for a first install. The Windows installer is unsigned. The smaller update executable and signed manifest serve the in-app updater. GitHub’s source archives contain this download page and images.
+**Upgrading from 1.3** downloads the full 1.16 GB package. Keep 4.1 GB free and stay connected until it finishes. Your local profile stays in place. No uninstall is needed.
+
+Choose **PitWall-1.4-Setup.exe** for a first install. The Windows installer is unsigned. The smaller update executable and signed manifest serve the in-app updater. GitHub’s source archives contain this download page and images.
 
 ![Race overview showing position, lap time, fuel and the circuit in Demo](PitWall-0.png)
 
@@ -52,12 +54,13 @@ Set a clean reference lap in **Lap Coach**. Compare braking and throttle pickup 
 
 ## What’s next
 
-The next planned update focuses on clearer follow-up questions, smoother spoken numbers and radio calls that finish before braking. [View the full roadmap](ROADMAP.md) for coaching, strategy, rig displays and other simulators.
+We’re working on clearer coaching and shorter radio replies before braking zones. [View the full roadmap](ROADMAP.md) for coaching, strategy, rig displays and other simulators.
 
 ## Updates and saved data
 
 | Release | Changes for drivers |
 | --- | --- |
+| [1.4 · Privacy and startup](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.4) | Manage local files in Settings → Privacy & Data. The telemetry wizard has more room for instructions, and the new startup animation includes a short radio cue. |
 | [1.3 · Smarter tyre radio](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.3) | Ask Chris which tyre is hottest, then ask “What about the pressure on that one?” Chris remembers the wheel for up to 18 seconds and checks fresh readings on repeats. |
 | [1.2 · Windows release](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.2) | One name across the app, setup and Windows shortcuts. Update in place and retain your existing driver profile, settings and session history. |
 | [1.1 · In-app update](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.1) | Unified update versioning and a lightweight patch for compatible installations. |
@@ -65,7 +68,7 @@ The next planned update focuses on clearer follow-up questions, smoother spoken 
 
 **Local operation** — Radio recognition and playback run on your PC. You don’t need a paid voice service or an ElevenLabs account. Downloading builds and checking GitHub for updates require internet access.
 
-**Your data** — PIT / WALL stores driver profiles, session history and telemetry locally. You can remove saved data when uninstalling. The [privacy policy](PRIVACY.md) explains backups, update requests and the additional deletion controls in the upcoming v1.4 build. Review the [consumer agreement](CONSUMER-AGREEMENT.md) before use.
+**Your data** — PIT / WALL stores driver profiles, session history and telemetry locally. You can remove saved data when uninstalling. The [privacy policy](PRIVACY.md) explains backups, update requests and deletion controls. In 1.4, weekend performance logs and GitHub checks when opening Settings default to off. You can enable either in **Privacy & Data**. Review the [consumer agreement](CONSUMER-AGREEMENT.md) before use.
 
 **Backup and recovery** — Open **Settings → Setup & data** for backups, diagnostics or to rerun the wizard. To uninstall, use Windows Installed apps and select **PIT WALL Race Engineer**. Leave saved data removal unchecked if you want to keep your profile and recordings.
 
