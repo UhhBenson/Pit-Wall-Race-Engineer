@@ -2,7 +2,7 @@
 
 # PIT / WALL Race Engineer
 
-[Download 1.2](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.2/PitWall-1.2-Setup.exe) · [Project roadmap](ROADMAP.md) · [Release notes](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases)
+[Download 1.3](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.3/PitWall-1.3-Setup.exe) · [Project roadmap](ROADMAP.md) · [Release notes](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases)
 
 **Free for Windows x64 • F1 25 on PC • Local voice recognition and playback**
 
@@ -10,11 +10,11 @@ Ask Chris where you’ll rejoin after a pit stop, see which tyre is wearing fast
 
 | Getting started | What to do |
 | --- | --- |
-| **First installation** | [Download PIT / WALL Race Engineer 1.2 for Windows x64](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.2/PitWall-1.2-Setup.exe) · 1.08 GB |
+| **First installation** | [Download PIT / WALL Race Engineer 1.3 for Windows x64](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.3/PitWall-1.3-Setup.exe) · 1.08 GB |
 | **Existing installation** | Save your edits and stop driving or recording. Open **Settings → Check for updates → Update and restart**. |
-| **Already on 1.2** | [View release history](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases) or try a demo below. |
+| **Already on 1.3** | [View release history](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases) or try a demo below. |
 
-Choose **PitWall-1.2-Setup.exe** for a first install. The Windows installer is unsigned. The smaller update executable and signed manifest serve the in-app updater. GitHub’s source archives contain this download page and images.
+Choose **PitWall-1.3-Setup.exe** for a first install. The Windows installer is unsigned. The smaller update executable and signed manifest serve the in-app updater. GitHub’s source archives contain this download page and images.
 
 ![Race overview showing position, lap time, fuel and the circuit in Demo](PitWall-0.png)
 
@@ -58,6 +58,7 @@ The next planned update focuses on clearer follow-up questions, smoother spoken 
 
 | Release | Changes for drivers |
 | --- | --- |
+| [1.3 · Smarter tyre radio](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.3) | Ask Chris which tyre is hottest, then ask “What about the pressure on that one?” Chris remembers the wheel for up to 18 seconds and checks fresh readings on repeats. |
 | [1.2 · Windows release](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.2) | One name across the app, setup and Windows shortcuts. Update in place and retain your existing driver profile, settings and session history. |
 | [1.1 · In-app update](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.1) | Unified update versioning and a lightweight patch for compatible installations. |
 | 1.0 · Dashboard and maps | Introduced local radio, lap coaching and detachable windows, followed by smoother car movement and improved Setup Lab controls. |
