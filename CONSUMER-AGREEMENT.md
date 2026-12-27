@@ -1,14 +1,14 @@
 # PIT / WALL Race Engineer consumer agreement
 
-**Windows desktop companion · versions 1.3 through 1.5**
+**Windows desktop companion · versions 1.3 through 1.6**
 
-Please review these terms and the [privacy policy](PRIVACY.md) before using PIT / WALL. The privacy controls introduced in 1.4 are also available in 1.5.
+Please review these terms and the [privacy policy](PRIVACY.md) before using PIT / WALL. The privacy controls introduced in 1.4 are also available in 1.5 and 1.6.
 
 ## Your data stays on your computer
 
 PIT / WALL does not save your driver profile, racing history, microphone audio, setup feedback, telemetry or diagnostics remotely. The application saves its driver data locally for its features, including personalized coaching, settings, replay and session review. You control those files. No account or paid voice subscription is required.
 
-**You may delete your local application data at any time.** Finish an active session or recording first. In Windows Installed apps, uninstall PIT / WALL and confirm removal of saved data. Versions 1.4 and 1.5 also let you remove selected categories or all local app data without uninstalling through Settings → Privacy & Data. Confirming deletion closes the application. Deleting a category leaves any independent backups intact. Separately exported or synchronized copies must be removed where you saved them.
+**You may delete your local application data at any time.** Finish an active session or recording first. In Windows Installed apps, uninstall PIT / WALL and confirm removal of saved data. Versions 1.4 through 1.6 also let you remove selected categories or all local app data without uninstalling through Settings → Privacy & Data. Confirming deletion closes the application. Deleting a category leaves any independent backups intact. Separately exported or synchronized copies must be removed where you saved them.
 
 GitHub handles downloads and update checks. It may log network information such as your IP address and the requested release. The [privacy policy](PRIVACY.md) explains the settings for each version. If you share a report or post an issue, the recipient may retain it. Do not share other drivers’ personal information without permission.
 
