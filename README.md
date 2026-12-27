@@ -1,6 +1,6 @@
-<p align="center"><img src="PIT-WALL-Race-Engineer.jpg" width="440" alt="PIT / WALL Race Engineer"></p>
+<img src="PIT-WALL-Banner.png" width="100%" alt="PIT / WALL Race Engineer">
 
-# PIT / WALL Race Engineer
+# <img src="PIT-WALL-Profile.png" width="44" height="44" align="absmiddle" alt=""> PIT / WALL Race Engineer
 
 [Download 1.6](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.6/PitWall-1.6-Setup.exe) · [Privacy policy](PRIVACY.md) · [Consumer agreement](CONSUMER-AGREEMENT.md) · [Project roadmap](ROADMAP.md) · [Release notes](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases)
 
