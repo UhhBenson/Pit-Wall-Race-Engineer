@@ -2,23 +2,25 @@
 
 # PIT / WALL Race Engineer
 
-[Download 1.5](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.5/PitWall-1.5-Setup.exe) · [Privacy policy](PRIVACY.md) · [Consumer agreement](CONSUMER-AGREEMENT.md) · [Project roadmap](ROADMAP.md) · [Release notes](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases)
+[Download 1.6](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.6/PitWall-1.6-Setup.exe) · [Privacy policy](PRIVACY.md) · [Consumer agreement](CONSUMER-AGREEMENT.md) · [Project roadmap](ROADMAP.md) · [Release notes](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases)
 
 **Free for Windows x64 • F1 25 on PC • Local voice recognition and playback**
 
 Ask Chris where you’ll rejoin after a pit stop, see which tyre is wearing fastest, or compare your corner exits with your best lap. PIT / WALL reads the game's UDP telemetry while you drive. You stay in control of your car and setup.
 
+**New in 1.6** · Open **Strategy** with **Ctrl+3** and select **Why this call?** Ask Chris “What if we wait one more lap?” to compare tyre costs. Ask “Should we cover him?” to weigh a rival’s stop. After the race, filter Session Review by Strategy to revisit the calls.
+
 | Getting started | What to do |
 | --- | --- |
-| **First installation** | [Download PIT / WALL Race Engineer 1.5 for Windows x64](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.5/PitWall-1.5-Setup.exe) · 1.16 GB |
+| **First installation** | [Download PIT / WALL Race Engineer 1.6 for Windows x64](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.6/PitWall-1.6-Setup.exe) · 1.16 GB |
 | **Existing installation** | Save your edits and stop driving or recording. Back up in Settings → Setup & data, then open **Settings → Check for updates → Update and restart**. |
-| **Already on 1.5** | [View release history](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases) or try a demo below. |
+| **Already on 1.6** | [View release history](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases) or try a demo below. |
 
-**Updating from 1.4?** Compatible installations download a 2.1 MB patch. Upgrading from 1.3 requires the full 1.16 GB download and 4.1 GB of free space. Your local profile stays in place. No uninstall is needed.
+**Updating from 1.5?** Compatible installations download a 2.1 MB patch. Upgrading from 1.3 requires the full 1.16 GB download and 4.1 GB of free space. Your local profile stays in place. No uninstall is needed.
 
-Choose **PitWall-1.5-Setup.exe** for a first install. The Windows installer is unsigned. The smaller update executable and signed manifest serve the in-app updater. GitHub’s source archives contain this download page and images.
+Choose **PitWall-1.6-Setup.exe** for a first install. The Windows installer is unsigned. The smaller update executable and signed manifest serve the in-app updater. GitHub’s source archives contain this download page and images.
 
-![Race overview showing position, lap time, fuel and the circuit in Demo](PitWall-0.png)
+![Race overview showing position, lap time, fuel and the circuit in Demo](Page0.png)
 
 ## Your first drive
 
@@ -31,10 +33,10 @@ Choose **PitWall-1.5-Setup.exe** for a first install. The Windows installer is u
 
 | Live timing | Car monitor |
 | --- | --- |
-| [![Timing tower and circuit](PitWall-2.png)](PitWall-2.png) | [![Car and tyre temperatures](PitWall-3.png)](PitWall-3.png) |
+| [![Timing tower and circuit](Page2.png)](Page2.png) | [![Car and tyre temperatures](Page3.png)](Page3.png) |
 | Follow cars through numbered corners and check gaps, flags and incidents. | Compare four tyre temperatures, wear, fuel and car condition. |
 | **Strategy** | **Pit Wall** |
-| [![Pit strategy estimates](PitWall-6.png)](PitWall-6.png) | [![Pit Wall session monitor](PitWall-9.png)](PitWall-9.png) |
+| [![Pit strategy estimates](Page6.png)](Page6.png) | [![Pit Wall session monitor](Page9.png)](Page9.png) |
 | Estimate pit exit position, compare compounds and watch rival stops. | Follow timing, race control and the field across practice, qualifying and race sessions. |
 
 Click any screenshot to enlarge it. Press **Ctrl + K** to find a tool. Use **Pop out** in Pit Wall, Setup Lab or Session Review to move it to a second monitor.
@@ -48,7 +50,7 @@ Click any screenshot to enlarge it. Press **Ctrl + K** to find a tool. Use **Pop
 
 ### Improve between runs
 
-![Setup Lab in practice](PitWall-10.png)
+![Setup Lab in Demo](Page10.png)
 
 Set a clean reference lap in **Lap Coach**. Compare braking and throttle pickup at corners where you lose time. In practice, ask for your saved starting setup, make a change in the game and compare similar laps. **Driver Intelligence** tracks what worked at each circuit. **Session Review** helps you revisit feedback and results after the run. Changes in traffic, fuel and tyre condition can affect comparisons.
 
@@ -60,6 +62,7 @@ We’re working on clearer coaching and shorter radio replies before braking zon
 
 | Release | Changes for drivers |
 | --- | --- |
+| [1.6 · Race strategy and navigation](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.6) | See why the pit plan changed, compare stopping now with waiting a lap, and switch between numbered pages with Ctrl+1–9. |
 | [1.5 · Pit stop startup audio](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.5) | The radio click, wheel guns and engine pull-away now play in sync with the 3.5-second logo animation. Preview or disable the cue in Settings. |
 | [1.4 · Privacy and startup](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.4) | Manage local files in Settings → Privacy & Data. The telemetry wizard has more room for instructions, and the new startup animation includes a short radio cue. |
 | [1.3 · Smarter tyre radio](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.3) | Ask Chris which tyre is hottest, then ask “What about the pressure on that one?” Chris remembers the wheel for up to 18 seconds and checks fresh readings on repeats. |
