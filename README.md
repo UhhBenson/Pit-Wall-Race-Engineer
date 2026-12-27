@@ -37,7 +37,7 @@ Choose **PitWall-1.3-Setup.exe** for a first install. The Windows installer is u
 
 Click any screenshot to enlarge it. Press **Ctrl + K** to find a tool. Use **Pop out** in Pit Wall, Setup Lab or Session Review to move it to a second monitor.
 
-### Talk to Chris
+### Talk to Chris (Race Engineer)
 
 - **Traffic** — “Who is ahead?” Follow up with “Am I catching him?” or ask “Who’s in P10?”
 - **Car condition** — “Any damage?” or “How are my tyres?” Ask for a headset briefing and navigate with “next”, “back”, “repeat” or “stop”.
