@@ -2,23 +2,25 @@
 
 # PIT / WALL Race Engineer
 
+[Download 1.2](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.2/PitWall-1.2-Setup.exe) · [Project roadmap](ROADMAP.md) · [Release notes](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases)
+
 **Free for Windows x64 • F1 25 on PC • Local voice recognition and playback**
 
 Ask Chris where you’ll rejoin after a pit stop, see which tyre is wearing fastest, or compare your corner exits with your best lap. PIT / WALL reads the game's UDP telemetry while you drive. You stay in control of your car and setup.
 
 | Getting started | What to do |
 | --- | --- |
-| **First installation** | [Download the full RC2 Windows installer · 1.08 GB](https://github.com/UhhBenson/pitwall-releases/releases/download/v1.0.0-rc.2/PIT.WALL.1.0.RC2.Setup.exe), then update inside the app. |
-| **Already running RC1 or RC2** | Save your edits and stop driving or recording. Open **Settings → Check for updates → Update and restart** for [version 1.1](https://github.com/UhhBenson/pitwall-releases/releases/tag/v1.1). |
-| **Already on 1.1** | You have the latest published build. [Read all release notes](https://github.com/UhhBenson/pitwall-releases/releases). |
+| **First installation** | [Download PIT / WALL Race Engineer 1.2 for Windows x64](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/download/v1.2/PitWall-1.2-Setup.exe) · 1.08 GB |
+| **Existing installation** | Save your edits and stop driving or recording. Open **Settings → Check for updates → Update and restart**. |
+| **Already on 1.2** | [View release history](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases) or try a demo below. |
 
-The Windows installer is unsigned. The small files on the 1.1 release page are for the built-in updater. GitHub’s source archives contain this download page and images. For a first install, use the **Setup.exe** link above.
+Choose **PitWall-1.2-Setup.exe** for a first install. The Windows installer is unsigned. The smaller update executable and signed manifest serve the in-app updater. GitHub’s source archives contain this download page and images.
 
 ![Race overview showing position, lap time, fuel and the circuit in Demo](PitWall-0.png)
 
 ## Your first drive
 
-1. **Install** — Close any running copy. Allow 4.1 GB of free space for setup. The installer includes the desktop app, Chris’s recorded voice, local speech recognition models and circuit data. Look for **PIT WALL Tester** in the Windows Start menu.
+1. **Install** — Close any running copy. Allow 4.1 GB of free space for setup. The installer includes the desktop app, Chris’s recorded voice, local speech recognition models and circuit data. Look for **PIT WALL Race Engineer** in the Windows Start menu.
 2. **Set up the radio** — Pick a microphone and headphones in the wizard. Open **Team radio → Preview** to check playback. Hold **F9**, say “Radio check” and release. For hands-free use, enable listening and start with “Chris”.
 3. **Try Demo** — Select a circuit and run a scenario before opening the game. Watch a closing car, rising tyre temperatures or falling fuel. The screenshots here show simulated data.
 4. **Connect F1 25** — For play on the same PC, enable UDP telemetry in the game. Select format **2025**, IP **127.0.0.1** and port **20777**. Select **Live** in PIT / WALL and drive out of the garage. Run only one copy.
@@ -48,17 +50,21 @@ Click any screenshot to enlarge it. Press **Ctrl + K** to find a tool. Use **Pop
 
 Set a clean reference lap in **Lap Coach**. Compare braking and throttle pickup at corners where you lose time. In practice, ask for your saved starting setup, make a change in the game and compare similar laps. **Driver Intelligence** tracks what worked at each circuit. **Session Review** helps you revisit feedback and results after the run. Changes in traffic, fuel and tyre condition can affect comparisons.
 
+## What’s next
+
+The next planned update focuses on clearer follow-up questions, smoother spoken numbers and radio calls that finish before braking. [View the full roadmap](ROADMAP.md) for coaching, strategy, rig displays and other simulators.
+
 ## Updates and saved data
 
 | Release | Changes for drivers |
 | --- | --- |
-| [1.1 · In-app update](https://github.com/UhhBenson/pitwall-releases/releases/tag/v1.1) | RC1 drivers get RC2 improvements. Both builds move to the same update version while reusing installed voices, models and saved data. |
-| [1.0 RC2 · Maps and controls](https://github.com/UhhBenson/pitwall-releases/releases/tag/v1.0.0-rc.2) | Smoother circuit outlines and car movement, steadier labels and better spacing for Setup Lab and coaching buttons. |
-| [1.0 RC1 · First release candidate](https://github.com/UhhBenson/pitwall-releases/releases/tag/v1.0.0-rc.1) | Redesigned dashboard, offline radio commands, lap coaching, pit strategy and detachable windows. |
+| [1.2 · Windows release](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.2) | One name across the app, setup and Windows shortcuts. Update in place and retain your existing driver profile, settings and session history. |
+| [1.1 · In-app update](https://github.com/UhhBenson/Pit-Wall-Race-Engineer/releases/tag/v1.1) | Unified update versioning and a lightweight patch for compatible installations. |
+| 1.0 · Dashboard and maps | Introduced local radio, lap coaching and detachable windows, followed by smoother car movement and improved Setup Lab controls. |
 
 **Local operation** — Radio recognition and playback run on your PC. You don’t need a paid voice service or an ElevenLabs account. Downloading builds and checking GitHub for updates require internet access.
 
-**Backup and recovery** — Open **Settings → Setup & data** for backups, diagnostics or to rerun the wizard. To uninstall, use Windows Installed apps and select **PIT WALL Tester**. Leave saved data removal unchecked if you want to keep your profile and recordings.
+**Backup and recovery** — Open **Settings → Setup & data** for backups, diagnostics or to rerun the wizard. To uninstall, use Windows Installed apps and select **PIT WALL Race Engineer**. Leave saved data removal unchecked if you want to keep your profile and recordings.
 
 **Reporting a problem** — Include your version, session type, circuit, what you expected and what happened. Review any diagnostics for personal information before sharing.
 
